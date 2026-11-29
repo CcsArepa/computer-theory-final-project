@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/out.tac
+/output.txt
+.venv/
+.vscode/
+.idea/
