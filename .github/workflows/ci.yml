@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests (each phase in isolation)
+        run: python -m unittest discover -s tests/unit -v
+      - name: End-to-end suite (compile.py -> run.py on tests/programs)
+        run: python scripts/run_tests.py
+      - name: Course example through the CLI
+        run: |
+          python scripts/compile.py examples/course_example/program.src -o out.tac
+          python scripts/run.py out.tac
