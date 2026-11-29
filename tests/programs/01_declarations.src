@@ -1,0 +1,8 @@
+// Basic 1: declarations of int and bool variables.
+// Declared variables start at 0 / false.
+int x;
+bool ok;
+int a, b, c;   // several names in one declaration
+print(x);
+print(ok);
+print(a + b + c);

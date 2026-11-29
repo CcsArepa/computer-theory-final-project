@@ -1,0 +1,1 @@
+12_err_syntax.src:3:6: syntax error: expected ';' after '1' but found 'print' [hint: statements end with ';']

@@ -1,0 +1,12 @@
+// Control flow 1: if / else (the README conditional example).
+int x;
+int y;
+int z;
+x = 1;
+y = 2;
+if (x < y) { z = 1; } else { z = 0; }
+print(z);
+if (x > y) { z = 10; } else { z = 20; }
+print(z);
+if (z == 20) { print(1); }      // if without else
+if (z != 20) { print(999); }    // body skipped

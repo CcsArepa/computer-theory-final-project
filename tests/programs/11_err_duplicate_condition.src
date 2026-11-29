@@ -1,0 +1,10 @@
+// Semantic error 3: duplicate declaration and a non-bool condition.
+int x;
+int x;
+x = 3;
+while (x) {
+    x = x - 1;
+}
+{
+    int x;         // shadowing in an inner block is allowed
+}

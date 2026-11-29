@@ -1,0 +1,23 @@
+// Control flow 3: nested while loops and an else-if chain.
+int i;
+int j;
+int count;
+i = 1;
+count = 0;
+while (i <= 3) {
+    j = 1;
+    while (j <= i) {
+        count = count + 1;
+        j = j + 1;
+    }
+    i = i + 1;
+}
+print(count);                 // 1 + 2 + 3 = 6
+
+if (count < 5) {
+    print(1);
+} else if (count < 10) {
+    print(2);
+} else {
+    print(3);
+}

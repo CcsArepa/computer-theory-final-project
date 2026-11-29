@@ -1,0 +1,15 @@
+// Control flow 4: short-circuit evaluation of && and ||.
+// If && evaluated its right side, n / d would divide by zero.
+int n;
+int d;
+bool safe;
+n = 10;
+d = 0;
+if (d != 0 && n / d > 1) { print(1); } else { print(0); }
+if (d == 0 || n / d > 1) { print(1); } else { print(0); }
+safe = d != 0 && n / d > 1;
+print(safe);
+while (d < 3 && !(d == 2)) {
+    d = d + 1;
+}
+print(d);

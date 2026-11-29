@@ -1,0 +1,63 @@
+/* Integration 2: several classic algorithms in one program.
+   - gcd by Euclid's algorithm (subtraction form)
+   - first Fibonacci numbers
+   - factorial of 10
+   - Collatz steps for 27
+   - block scoping: inner 'x' shadows outer 'x' */
+int a;
+int b;
+int f0;
+int f1;
+int tmp;
+int k;
+int fact;
+int c;
+int steps;
+int x;
+
+// gcd(84, 36) = 12
+a = 84;
+b = 36;
+while (a != b) {
+    if (a > b) { a = a - b; } else { b = b - a; }
+}
+print(a);
+
+// Fibonacci: 0 1 1 2 3 5 8 13
+f0 = 0;
+f1 = 1;
+k = 0;
+while (k < 8) {
+    print(f0);
+    tmp = f0 + f1;
+    f0 = f1;
+    f1 = tmp;
+    k = k + 1;
+}
+
+// 10! = 3628800
+fact = 1;
+k = 1;
+while (k <= 10) {
+    fact = fact * k;
+    k = k + 1;
+}
+print(fact);
+
+// Collatz steps for 27 = 111
+c = 27;
+steps = 0;
+while (c != 1) {
+    if (c - (c / 2) * 2 == 0) { c = c / 2; } else { c = 3 * c + 1; }
+    steps = steps + 1;
+}
+print(steps);
+
+// Scoping: the inner x is a different variable.
+x = 1;
+{
+    int x;
+    x = 99;
+    print(x);
+}
+print(x);

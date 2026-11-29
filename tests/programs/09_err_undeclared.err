@@ -1,0 +1,2 @@
+09_err_undeclared.src:4:1: semantic error: undeclared identifier 'y' [hint: declare it first, e.g. 'int y;']
+09_err_undeclared.src:5:7: semantic error: undeclared identifier 'total' [hint: declare it first, e.g. 'int total;']

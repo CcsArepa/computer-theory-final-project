@@ -1,0 +1,14 @@
+// Basic 2: assignments (the README example x = a + 3).
+int a;
+int x;
+bool flag;
+a = 4;
+x = a + 3;
+print(x);
+x = x;          // self-assignment
+a = x;
+print(a);
+flag = true;
+print(flag);
+flag = false;
+print(flag);

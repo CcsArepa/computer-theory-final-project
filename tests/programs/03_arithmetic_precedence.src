@@ -1,0 +1,10 @@
+// Basic 3: arithmetic, precedence and associativity.
+int r;
+r = 2 + 3 * 4;        print(r);   // * binds tighter than +      -> 14
+r = (2 + 3) * 4;      print(r);   // parentheses                 -> 20
+r = 20 - 5 - 3;       print(r);   // left-assoc: (20-5)-3         -> 12
+r = 100 / 10 / 2;     print(r);   // left-assoc: (100/10)/2       -> 5
+r = 7 / 2;            print(r);   // integer division             -> 3
+r = -7 / 2;           print(r);   // truncates toward zero        -> -3
+r = 7 - -2;           print(r);   // unary minus                  -> 9
+r = 1 + 2 * 3 - 8 / 4; print(r);  // 1 + 6 - 2                    -> 5

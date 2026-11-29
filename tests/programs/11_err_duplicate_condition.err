@@ -1,0 +1,2 @@
+11_err_duplicate_condition.src:3:5: semantic error: duplicate declaration of 'x' [hint: already declared at line 2 in this scope]
+11_err_duplicate_condition.src:5:8: semantic error: invalid condition: while condition must be bool, found int [hint: use a comparison such as x != 0]

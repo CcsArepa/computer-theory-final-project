@@ -1,0 +1,13 @@
+// Basic 4: relational, equality and logical operators as values.
+int x;
+int y;
+bool b;
+x = 3;
+y = 5;
+b = x < y;               print(b);   // true
+b = x >= y;              print(b);   // false
+b = x + 2 == y;          print(b);   // arithmetic before == -> true
+b = x != y && y > 4;     print(b);   // true
+b = x > y || !(y == 5);  print(b);   // false
+b = !b;                  print(b);   // true
+b = true == false;       print(b);   // bool equality -> false

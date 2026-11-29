@@ -1,0 +1,7 @@
+// Semantic error 2: type errors.
+int x;
+bool ok;
+x = 1;
+ok = x + 1;        // int assigned to bool
+x = ok;            // bool assigned to int
+x = x + true;      // arithmetic on bool

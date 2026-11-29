@@ -1,0 +1,4 @@
+// Negative test: syntax error (missing semicolon).
+int x;
+x = 1
+print(x);

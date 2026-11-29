@@ -1,0 +1,7 @@
+// Negative test: well-typed program that divides by zero at run time.
+int a;
+int b;
+a = 8;
+print(a);
+b = a / (a - 8);
+print(b);

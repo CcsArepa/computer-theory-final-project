@@ -1,0 +1,27 @@
+// Integration 1: print all prime numbers below 30 (trial division).
+// Uses nested loops, bool flags, && short-circuit and a modulo idiom.
+int n;
+int d;
+int rem;
+int found;
+bool isPrime;
+
+n = 2;
+found = 0;
+while (n < 30) {
+    isPrime = true;
+    d = 2;
+    while (d * d <= n && isPrime) {
+        rem = n - (n / d) * d;      // n mod d
+        if (rem == 0) {
+            isPrime = false;
+        }
+        d = d + 1;
+    }
+    if (isPrime) {
+        print(n);
+        found = found + 1;
+    }
+    n = n + 1;
+}
+print(found);
