@@ -1,0 +1,35 @@
+{
+  "status": "FAILED",
+  "summary": {
+    "Undeclared variables": 2,
+    "Duplicate declarations": 0,
+    "Type errors": 0,
+    "Invalid conditions": 0
+  },
+  "symbols": [
+    {
+      "name": "x",
+      "type": "int",
+      "storage": "x",
+      "line": 2,
+      "col": 5,
+      "scope_depth": 0
+    }
+  ],
+  "errors": [
+    {
+      "phase": "semantic",
+      "message": "undeclared identifier 'y'",
+      "line": 4,
+      "col": 1,
+      "hint": "declare it first, e.g. 'int y;'"
+    },
+    {
+      "phase": "semantic",
+      "message": "undeclared identifier 'total'",
+      "line": 5,
+      "col": 7,
+      "hint": "declare it first, e.g. 'int total;'"
+    }
+  ]
+}

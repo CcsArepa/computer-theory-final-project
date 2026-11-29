@@ -1,0 +1,85 @@
+{
+  "node": "Program",
+  "line": 2,
+  "col": 1,
+  "stmts": [
+    {
+      "node": "VarDecl",
+      "line": 2,
+      "col": 5,
+      "var_type": "int",
+      "ident": "x",
+      "storage": "x"
+    },
+    {
+      "node": "Assign",
+      "line": 3,
+      "col": 1,
+      "target": {
+        "node": "Name",
+        "line": 3,
+        "col": 1,
+        "ident": "x",
+        "type": "int",
+        "storage": "x"
+      },
+      "value": {
+        "node": "IntLiteral",
+        "line": 3,
+        "col": 5,
+        "value": 5,
+        "type": "int"
+      }
+    },
+    {
+      "node": "Assign",
+      "line": 4,
+      "col": 1,
+      "target": {
+        "node": "Name",
+        "line": 4,
+        "col": 1,
+        "ident": "y",
+        "type": null,
+        "storage": null
+      },
+      "value": {
+        "node": "Binary",
+        "line": 4,
+        "col": 5,
+        "op": "+",
+        "left": {
+          "node": "Name",
+          "line": 4,
+          "col": 5,
+          "ident": "x",
+          "type": "int",
+          "storage": "x"
+        },
+        "right": {
+          "node": "IntLiteral",
+          "line": 4,
+          "col": 9,
+          "value": 1,
+          "type": "int"
+        },
+        "type": "int",
+        "op_line": 4,
+        "op_col": 7
+      }
+    },
+    {
+      "node": "Print",
+      "line": 5,
+      "col": 1,
+      "value": {
+        "node": "Name",
+        "line": 5,
+        "col": 7,
+        "ident": "total",
+        "type": null,
+        "storage": null
+      }
+    }
+  ]
+}

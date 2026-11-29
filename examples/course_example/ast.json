@@ -1,0 +1,271 @@
+{
+  "node": "Program",
+  "line": 2,
+  "col": 1,
+  "stmts": [
+    {
+      "node": "VarDecl",
+      "line": 2,
+      "col": 5,
+      "var_type": "int",
+      "ident": "x",
+      "storage": "x"
+    },
+    {
+      "node": "VarDecl",
+      "line": 3,
+      "col": 5,
+      "var_type": "int",
+      "ident": "sum",
+      "storage": "sum"
+    },
+    {
+      "node": "VarDecl",
+      "line": 4,
+      "col": 6,
+      "var_type": "bool",
+      "ident": "ok",
+      "storage": "ok"
+    },
+    {
+      "node": "Assign",
+      "line": 6,
+      "col": 1,
+      "target": {
+        "node": "Name",
+        "line": 6,
+        "col": 1,
+        "ident": "x",
+        "type": "int",
+        "storage": "x"
+      },
+      "value": {
+        "node": "IntLiteral",
+        "line": 6,
+        "col": 5,
+        "value": 1,
+        "type": "int"
+      }
+    },
+    {
+      "node": "Assign",
+      "line": 7,
+      "col": 1,
+      "target": {
+        "node": "Name",
+        "line": 7,
+        "col": 1,
+        "ident": "sum",
+        "type": "int",
+        "storage": "sum"
+      },
+      "value": {
+        "node": "IntLiteral",
+        "line": 7,
+        "col": 7,
+        "value": 0,
+        "type": "int"
+      }
+    },
+    {
+      "node": "While",
+      "line": 9,
+      "col": 1,
+      "cond": {
+        "node": "Binary",
+        "line": 9,
+        "col": 8,
+        "op": "<=",
+        "left": {
+          "node": "Name",
+          "line": 9,
+          "col": 8,
+          "ident": "x",
+          "type": "int",
+          "storage": "x"
+        },
+        "right": {
+          "node": "IntLiteral",
+          "line": 9,
+          "col": 13,
+          "value": 3,
+          "type": "int"
+        },
+        "type": "bool",
+        "op_line": 9,
+        "op_col": 10
+      },
+      "body": {
+        "node": "Block",
+        "line": 9,
+        "col": 16,
+        "stmts": [
+          {
+            "node": "Assign",
+            "line": 10,
+            "col": 5,
+            "target": {
+              "node": "Name",
+              "line": 10,
+              "col": 5,
+              "ident": "sum",
+              "type": "int",
+              "storage": "sum"
+            },
+            "value": {
+              "node": "Binary",
+              "line": 10,
+              "col": 11,
+              "op": "+",
+              "left": {
+                "node": "Name",
+                "line": 10,
+                "col": 11,
+                "ident": "sum",
+                "type": "int",
+                "storage": "sum"
+              },
+              "right": {
+                "node": "Name",
+                "line": 10,
+                "col": 17,
+                "ident": "x",
+                "type": "int",
+                "storage": "x"
+              },
+              "type": "int",
+              "op_line": 10,
+              "op_col": 15
+            }
+          },
+          {
+            "node": "Assign",
+            "line": 11,
+            "col": 5,
+            "target": {
+              "node": "Name",
+              "line": 11,
+              "col": 5,
+              "ident": "x",
+              "type": "int",
+              "storage": "x"
+            },
+            "value": {
+              "node": "Binary",
+              "line": 11,
+              "col": 9,
+              "op": "+",
+              "left": {
+                "node": "Name",
+                "line": 11,
+                "col": 9,
+                "ident": "x",
+                "type": "int",
+                "storage": "x"
+              },
+              "right": {
+                "node": "IntLiteral",
+                "line": 11,
+                "col": 13,
+                "value": 1,
+                "type": "int"
+              },
+              "type": "int",
+              "op_line": 11,
+              "op_col": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "node": "Assign",
+      "line": 14,
+      "col": 1,
+      "target": {
+        "node": "Name",
+        "line": 14,
+        "col": 1,
+        "ident": "ok",
+        "type": "bool",
+        "storage": "ok"
+      },
+      "value": {
+        "node": "Binary",
+        "line": 14,
+        "col": 6,
+        "op": "==",
+        "left": {
+          "node": "Name",
+          "line": 14,
+          "col": 6,
+          "ident": "sum",
+          "type": "int",
+          "storage": "sum"
+        },
+        "right": {
+          "node": "IntLiteral",
+          "line": 14,
+          "col": 13,
+          "value": 6,
+          "type": "int"
+        },
+        "type": "bool",
+        "op_line": 14,
+        "op_col": 10
+      }
+    },
+    {
+      "node": "If",
+      "line": 16,
+      "col": 1,
+      "cond": {
+        "node": "Name",
+        "line": 16,
+        "col": 5,
+        "ident": "ok",
+        "type": "bool",
+        "storage": "ok"
+      },
+      "then_branch": {
+        "node": "Block",
+        "line": 16,
+        "col": 9,
+        "stmts": [
+          {
+            "node": "Print",
+            "line": 17,
+            "col": 5,
+            "value": {
+              "node": "Name",
+              "line": 17,
+              "col": 11,
+              "ident": "sum",
+              "type": "int",
+              "storage": "sum"
+            }
+          }
+        ]
+      },
+      "else_branch": {
+        "node": "Block",
+        "line": 18,
+        "col": 8,
+        "stmts": [
+          {
+            "node": "Print",
+            "line": 19,
+            "col": 5,
+            "value": {
+              "node": "IntLiteral",
+              "line": 19,
+              "col": 11,
+              "value": 0,
+              "type": "int"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

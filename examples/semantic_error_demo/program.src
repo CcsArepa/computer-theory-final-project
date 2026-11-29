@@ -1,0 +1,5 @@
+// Semantic error 1: use of undeclared identifiers.
+int x;
+x = 5;
+y = x + 1;
+print(total);

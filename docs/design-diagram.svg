@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1180" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <text x="590" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">Mini-Lang compiler pipeline</text>
+
+  <!-- stage boxes -->
+  <g font-size="15" text-anchor="middle">
+    <rect x="20"  y="80" width="140" height="70" rx="8" fill="#eef2f7" stroke="#4a6a8a"/>
+    <text x="90"  y="110" font-weight="bold">Source</text><text x="90" y="132" font-size="13">program.src</text>
+
+    <rect x="210" y="80" width="140" height="70" rx="8" fill="#dbe8f5" stroke="#2f5f8f"/>
+    <text x="280" y="110" font-weight="bold">Lexer</text><text x="280" y="132" font-size="13">src/lexer</text>
+
+    <rect x="400" y="80" width="140" height="70" rx="8" fill="#dbe8f5" stroke="#2f5f8f"/>
+    <text x="470" y="110" font-weight="bold">Parser</text><text x="470" y="132" font-size="13">src/parser</text>
+
+    <rect x="590" y="80" width="140" height="70" rx="8" fill="#dbe8f5" stroke="#2f5f8f"/>
+    <text x="660" y="110" font-weight="bold">Semantics</text><text x="660" y="132" font-size="13">src/semantics</text>
+
+    <rect x="780" y="80" width="140" height="70" rx="8" fill="#fbe3cf" stroke="#c0661a"/>
+    <text x="850" y="110" font-weight="bold">Codegen</text><text x="850" y="132" font-size="13">src/ir</text>
+
+    <rect x="970" y="80" width="180" height="70" rx="8" fill="#fbe3cf" stroke="#c0661a"/>
+    <text x="1060" y="110" font-weight="bold">TAC interpreter</text><text x="1060" y="132" font-size="13">src/runtime</text>
+  </g>
+
+  <!-- arrows with data labels -->
+  <g stroke="#333" stroke-width="2" marker-end="url(#arr)">
+    <line x1="160" y1="115" x2="208" y2="115"/>
+    <line x1="350" y1="115" x2="398" y2="115"/>
+    <line x1="540" y1="115" x2="588" y2="115"/>
+    <line x1="730" y1="115" x2="778" y2="115"/>
+    <line x1="920" y1="115" x2="968" y2="115"/>
+  </g>
+  <g font-size="12" text-anchor="middle" fill="#333">
+    <text x="184" y="70">text</text>
+    <text x="374" y="70">Token[]</text>
+    <text x="564" y="70">AST</text>
+    <text x="754" y="62">typed AST</text><text x="754" y="76">+ symbols</text>
+    <text x="944" y="70">.tac file</text>
+  </g>
+
+  <!-- artifacts -->
+  <g font-size="12" text-anchor="middle" fill="#555">
+    <text x="280" y="180">tokens.json</text>
+    <text x="470" y="180">ast.json</text>
+    <text x="660" y="180">semantic.json</text>
+    <text x="850" y="180">program.tac</text>
+    <text x="1060" y="180">stdout / output.txt</text>
+  </g>
+
+  <!-- diagnostics channel -->
+  <rect x="210" y="230" width="520" height="44" rx="8" fill="#fde8e8" stroke="#b33"/>
+  <text x="470" y="257" text-anchor="middle" font-size="14" fill="#7a1f1f">Diagnostics: file:line:col: phase error: message [hint]  →  exit 1</text>
+  <g stroke="#b33" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)">
+    <line x1="280" y1="190" x2="280" y2="228"/>
+    <line x1="470" y1="190" x2="470" y2="228"/>
+    <line x1="660" y1="190" x2="660" y2="228"/>
+  </g>
+  <rect x="970" y="230" width="180" height="44" rx="8" fill="#fde8e8" stroke="#b33"/>
+  <text x="1060" y="257" text-anchor="middle" font-size="13" fill="#7a1f1f">runtime error → exit 3</text>
+  <line x1="1060" y1="190" x2="1060" y2="228" stroke="#b33" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+
+  <text x="590" y="315" text-anchor="middle" font-size="13" fill="#444">scripts/compile.py covers Lexer → Codegen;  scripts/run.py runs the TAC;  scripts/run_tests.py checks both end-to-end</text>
+</svg>
